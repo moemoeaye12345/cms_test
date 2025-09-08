@@ -1,0 +1,22 @@
+.banner {
+    width: 100%;
+    height: 400px;
+    padding: 0;
+    display: flex;
+    background-color: yellow;
+    justify-content: space-between;
+
+    .list {
+        background-color: white;
+    }
+
+    .text {
+        display: flex;
+    }
+
+    .image {
+        // display: flex;
+        // justify-content: flex-end;
+        padding-top: 0;
+    }
+}

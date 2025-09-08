@@ -1,0 +1,53 @@
+.container {
+
+    padding-top: 10px;
+    background-color: rebeccapurple;
+
+    
+    .nav_wrapper{
+
+        padding-top: 10px;
+        display: flex;
+        background-color: red;
+
+        .logo{
+            padding: 10px;
+            background-color: purple;
+        }
+
+        .nav{
+            background-color: plum;
+            
+
+            li{
+                display: inline-flex;
+                list-style: none;
+                padding-top: 10px;
+                padding-left: 2.5rem;
+            }
+            
+            button.button{
+                display: block;
+                justify-content: right;
+
+            }
+
+            
+        }
+
+        .search{
+            padding: 10px;
+            background-color: grey;
+
+            i{
+                padding-left: 20px;
+            }
+        }
+
+
+        
+        
+    }
+
+    
+}
